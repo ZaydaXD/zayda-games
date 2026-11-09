@@ -29,7 +29,7 @@
       "exe": "Anime Adventures.exe",
       "folder": "ZaydaAnimeAdventures",
       "free": "https://github.com/ZaydaXD/adventures-updates/releases/latest/download/AnimeAdventures.zip",
-      "premium": false
+      "premium": true
     },
     {
       "id": "slayers",
