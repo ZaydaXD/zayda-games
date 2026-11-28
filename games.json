@@ -40,6 +40,16 @@
       "folder": "SlayersFisher",
       "free": "https://github.com/ZaydaXD/slayers-updates/releases/latest/download/SlayersFisher.zip",
       "premium": false
+    },
+    {
+      "id": "champions",
+      "icon": "icons/champions.png",
+      "name": "Anime Champions X",
+      "tagline": "Zayda's Champions X Raid Macro",
+      "exe": "AnimeChampionsX.exe",
+      "folder": "AnimeChampionsX",
+      "free": "https://github.com/ZaydaXD/acx-updates/releases/latest/download/AnimeChampionsX.zip",
+      "premium": false
     }
   ]
 }
