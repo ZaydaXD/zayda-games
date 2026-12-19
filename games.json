@@ -49,7 +49,7 @@
       "exe": "AnimeChampionsX.exe",
       "folder": "AnimeChampionsX",
       "free": "https://github.com/ZaydaXD/acx-updates/releases/latest/download/AnimeChampionsX.zip",
-      "premium": false
+      "premium": true
     }
   ]
 }
